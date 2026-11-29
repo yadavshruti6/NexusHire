@@ -1,4 +1,5 @@
 # NexusHire
+**Live demo:** https://nexus-hire-tawny.vercel.app
 
 <p align="center">
    <img src="https://capsule-render.vercel.app/api?type=waving&height=260&text=NexusHire&fontAlign=50&fontAlignY=34&desc=Recruitment%20Operations%20Platform&descAlign=50&descAlignY=58&color=0:0f172a,100:334155&fontColor=ffffff" alt="NexusHire banner" />
