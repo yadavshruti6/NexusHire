@@ -174,7 +174,7 @@ export default function AnalyticsPage() {
     <div className="min-h-screen bg-background">
       <Navigation />
       <main className="container mx-auto px-4 py-8">
-        <div className="flex items-center justify-between mb-8">
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-8">
           <div>
             <h1 className="text-3xl font-bold text-foreground">Analytics & Insights</h1>
             <p className="text-muted-foreground">Track pipeline health, hiring velocity, and assessment performance across your workflow.</p>
