@@ -85,7 +85,7 @@ export default function CandidatesPage() {
       <SearchCommand open={searchOpen} onOpenChange={setSearchOpen} />
 
       <main className="container mx-auto px-4 py-8">
-        <div className="flex items-center justify-between mb-8">
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between mb-8">
           <div>
             <h1 className="text-3xl font-bold text-foreground">Candidates</h1>
             <p className="text-muted-foreground">Manage your candidate pipeline and hiring process</p>
