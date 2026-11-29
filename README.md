@@ -220,4 +220,4 @@ B.Tech, Electronics and Communication Engineering
 Indian Institute of Information Technology Kota (IIIT Kota)
 
 - GitHub: https://github.com/yadavshruti6
-- Email: shrutiyadav7533@gmail.com
+- Email: shrutiyadav7861@gmail.com
